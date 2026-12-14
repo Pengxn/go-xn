@@ -9,8 +9,8 @@ tool (
 
 require (
 	github.com/agiledragon/gomonkey/v2 v2.14.5
-	github.com/getsentry/sentry-go v0.50.0
-	github.com/getsentry/sentry-go/gin v0.50.0
+	github.com/getsentry/sentry-go v0.50.1
+	github.com/getsentry/sentry-go/gin v0.50.1
 	github.com/gin-gonic/gin v1.12.0
 	github.com/go-mail/mail/v2 v2.3.0
 	github.com/go-sql-driver/mysql v1.11.0
