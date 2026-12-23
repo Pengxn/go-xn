@@ -31,7 +31,7 @@ require (
 	github.com/schollz/progressbar/v3 v3.19.1
 	github.com/smartystreets/goconvey v1.8.1
 	github.com/urfave/cli/v3 v3.16.0
-	github.com/yuin/goldmark v1.8.7
+	github.com/yuin/goldmark v1.8.8
 	go.opentelemetry.io/contrib/bridges/otelslog v0.21.1
 	go.opentelemetry.io/contrib/instrumentation/github.com/gin-gonic/gin/otelgin v0.73.0
 	go.opentelemetry.io/otel v1.48.0
