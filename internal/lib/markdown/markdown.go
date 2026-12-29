@@ -3,16 +3,18 @@ package markdown
 import (
 	"bytes"
 
-	"github.com/yuin/goldmark"
-	"github.com/yuin/goldmark/extension"
+	"github.com/yuin/goldmark/v2/extension"
+	"github.com/yuin/goldmark/v2/parser"
+	"github.com/yuin/goldmark/v2/renderer/html"
 )
 
 // ToHTML converts markdown content to HTML.
 func ToHTML(content []byte) ([]byte, error) {
-	md := goldmark.New(goldmark.WithExtensions(extension.GFM))
+	p := parser.New(parser.WithExtensions(extension.NewGFMParser()))
+	r := html.New(html.WithExtensions(extension.NewGFMHTMLRenderer()))
 
 	var buf bytes.Buffer
-	if err := md.Convert(content, &buf); err != nil {
+	if err := r.Render(&buf, content, p.Parse(content)); err != nil {
 		return nil, err
 	}
 
